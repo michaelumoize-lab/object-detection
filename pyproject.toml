@@ -1,0 +1,32 @@
+[project]
+name = "object-detection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Michael Umoize", email = "michaelumoize@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "ipykernel>=7.4.0",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "pip>=26.3",
+    "python-multipart>=0.0.34",
+    "ultralytics>=8.4.223",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+object-detection = "object_detection:main"
+webcam-detect = "object_detection.webcam:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

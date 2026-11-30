@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments & env files
+.venv
+.env
+.env.*
+
+# Model weights & exported artifacts
+weights/
+*.pt
+*.onnx
+*_openvino_model/
+
+# Logs & OS files
+kernel.errors.txt
+*.log
+.DS_Store
+Thumbs.db
